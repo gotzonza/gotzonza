@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Gotzon 👋</h1>
 
 <p align="center">
-  Software developer at <a href="https://vitruve.fit">Vitruve</a>.<br>
+  Product Engineer at <a href="https://vitruve.fit">Vitruve</a>.<br>
   I build native Apple apps, the backends behind them, and side projects that run on-device.
 </p>
 
@@ -15,7 +15,7 @@
       <h4>🏋️ <a href="https://vitruve.fit">Vitruve</a></h4>
       Hardware + software platform for velocity-based training. Coaches and athletes use it to
       measure every rep, plan programs and track progress.
-      <br><br><sub>Day job · iOS · backend</sub>
+      <br><br><sub>Product Engineer · iOS · backend</sub>
     </td>
     <td width="50%" valign="top">
       <h4>🎙️ <a href="https://github.com/gotzonza/silbo">Silbo</a></h4>
