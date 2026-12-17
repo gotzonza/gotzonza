@@ -32,6 +32,14 @@
       <br><br><sub>Swift · SwiftUI · Next.js · Tailwind</sub>
     </td>
     <td width="50%" valign="top">
+      <h4>🃏 <a href="https://twirlcards.com">Twirl</a></h4>
+      iOS card game with questions for couples, friends and groups, plus a content engine that
+      turns every deck into daily videos and carousels for social media.
+      <br><br><sub>Swift · SwiftUI · Remotion · Astro · Bun</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>🧪 Always tinkering</h4>
       Games, simulators and experiments with AI agents, mostly in Swift and Rust.
       <br><br><sub>Side projects</sub>
