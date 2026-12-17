@@ -18,7 +18,7 @@
       <br><br><sub>Product Engineer · all the software, end to end</sub>
     </td>
     <td width="50%" valign="top">
-      <h4>🎙️ <a href="https://github.com/gotzonza/silbo">Silbo</a></h4>
+      <h4>🎙️ <a href="https://gotzonza.github.io/silbo/">Silbo</a></h4>
       Private, on-device dictation for macOS. Hold a shortcut, speak, and the text is pasted where your
       cursor is. Runs locally and uses ~15 MB of RAM when idle.
       <br><br><sub>Swift · AppKit · on-device speech · open source</sub>
@@ -26,7 +26,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🌍 Nomad Tracker</h4>
+      <h4>🌍 <a href="https://www.thenomadtracker.com">Nomad Tracker</a></h4>
       iOS app and website that track how many days you spend in each country, for digital nomads
       who need to stay on top of visa and tax limits.
       <br><br><sub>Swift · SwiftUI · Next.js · Tailwind</sub>
